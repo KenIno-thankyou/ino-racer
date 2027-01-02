@@ -1,0 +1,25 @@
+{
+ "id": "/ino-racer/",
+ "name": "いのレース",
+ "short_name": "いのレース",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F9CF6B",
+ "theme_color": "#F9CF6B",
+ "icons": [
+  {
+   "src": "icon-maru.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-maru.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
